@@ -1,0 +1,25 @@
+header{
+    text-align: center;
+
+}
+#logo{
+width: 200px;
+
+}
+
+#sfondo-giallo{
+    color: #087878;
+    border-top: 1px solid orangered;
+    padding: 20px 0;
+    margin: 20px 0;
+    background-color: lightyellow;
+}
+
+body{
+    margin: 0;
+}
+
+main {
+width: 750px;
+margin:auto
+}
